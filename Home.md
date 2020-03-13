@@ -56,7 +56,7 @@ SpringBoot апликацијата е доста едноставна. Се б�
 ова репо. Aпликацијата во себе содржи неколку класи кои се потребни за да
 функционира подобро.
 
-> The application is also protected with a simple `OAuth JWT` authentication and authorization. The implementation is pretty straight forward and is available in this repo. The application in itself contains a couple of other classes which are needed for it to function better.
+> The application is also protected with a simple `OAuth JWT` authentication and authorization. The implementation is pretty straight forward and is available in this repo. The application itself contains a couple of other classes which are needed for it to function better.
 
 Тоа се `Initializer.java` и `CustomExceptionHandler.java`. Можете
 да ги погледнете и лесно е да се заклучи за што служат.
@@ -85,7 +85,7 @@ for the app to work as it should.
 > The application should work without any modifications. If you do some modifications
 on the port of your Spring app, please propagate them in the `axios` component in the React
 app, located in `frontend/src/axios/axios.js`.
-All changes and upgrades are welcomed and encouraged.
+All changes and upgrades are welcome and encouraged.
 
 #### Shell скрипти
 > ##### Shell scripts
@@ -95,7 +95,9 @@ All changes and upgrades are welcomed and encouraged.
 датотеката што е родител на видеата (пр. `/home/konstantin/Videos`).
 Покрај преместувањето на таа скрипта, потребно е да се дадат
 пермисии за апликацијата да ја извршува
-```chmod 755 formatVideo.sh```
+```shell
+chmod 755 formatVideo.sh
+```
 Oсвен таа скрипта, потребно е да направите уште една скрипта
 `m3u8gen.sh`, која ќе биде празна, но со исти пермисии како и
 `formatVideo.sh`. Неопходно е скриптите да бидат именувани вака и да
@@ -104,8 +106,7 @@ Oсвен таа скрипта, потребно е да направите у�
 > This git contains only one script which acts as a master script (`formatVideo.sh`).
 The script encodes and encrypts the given video and creates an .m3u8 file, accordingly.
 It is important that you put the script in the parent folder of your videos (ex. `/home/konstantin/Videos`).
-After relocating the script in the needed location, make sure you give it executable permission:
-```chmod 755 formatVideo.sh```. Other than that script, you need to create another one named `m3u8gen.sh` which will be empty.
+After relocating the script in the needed location, make sure you give it executable permission: ```chmod 755 formatVideo.sh```. Other than that script, you need to create another one named `m3u8gen.sh` which will be empty.
 This script will be used by the master script when working with the videos. Make sure you give it executable permissions as well.
 
 Енкрипцијата на видеата се врши преку генериран код од страна на
@@ -130,7 +131,7 @@ Apache server to serve the videos.
 A simple configuration needs to be added to the config file of Apache. I used Apache2
 on Ubuntu 19.10, but you can use NginX, if you choose to.
 
-```
+```xml
 <VirtualHost *:80>
     DocumentRoot /home/konstantin/Videos/
     Alias /videos "/home/konstantin/Videos"
