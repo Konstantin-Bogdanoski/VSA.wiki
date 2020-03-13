@@ -49,7 +49,7 @@ SpringBoot апликацијата е доста едноставна. Се б�
 податоците бидејќи се подразбира дека треба да бидат имплементирани
 за да работи апликацијата.
 
-> For the service and persistence layer, the classes are left out, because it is know that they should be implemented in the app
+> For the service and persistence layer, the classes are left out, because we know they should be implemented in the app
 
 Апликацијата исто така е заштитена со едноставан `OAuth JWT`
 автентикација и авторизација. Имплементацијата е достапна на
