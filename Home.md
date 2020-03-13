@@ -95,7 +95,7 @@ All changes and upgrades are welcome and encouraged.
 датотеката што е родител на видеата (пр. `/home/konstantin/Videos`).
 Покрај преместувањето на таа скрипта, потребно е да се дадат
 пермисии за апликацијата да ја извршува
-```shell
+```bash
 chmod 755 formatVideo.sh
 ```
 Oсвен таа скрипта, потребно е да направите уште една скрипта
