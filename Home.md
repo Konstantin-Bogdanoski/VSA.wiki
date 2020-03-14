@@ -168,3 +168,7 @@ The config file on Ubuntu 19.10 is located in `/etc/apache2/sites-enabled/000-de
 > This project was done by **Konstantin Bogdanoski** and **Natasha Stojanova**, together
 with professor **PhD. Sasho Gramatikov**, a part of the course Multimedia Networks, of the
 Faculty of Computer Science and Engineering (FCSE), 2019-2020, Skopje, North Macedonia.
+
+
+##### Проектот не е наменет за дистрибуирање. Сите права се задржани.
+> ##### The project is not meant for redistribution. All rights reserved.
